@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ex01",
+    "title": "Variables and Types",
+    "path": "basics/ex01-variables.kt",
+    "solutionPath": "basics/ex01-variables.solution.kt",
+    "difficulty": "easy",
+    "tags": ["basics"]
+  },
+  {
+    "id": "ex02",
+    "title": "Null Safety",
+    "path": "basics/ex02-null-safety.kt",
+    "solutionPath": "basics/ex02-null-safety.solution.kt",
+    "difficulty": "easy",
+    "tags": ["null-safety"]
+  }
+]
